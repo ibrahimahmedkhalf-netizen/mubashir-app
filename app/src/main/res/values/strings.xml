@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مباشر أبوخليفة</string>
+    <string name="founder_line">مؤسس المشروع ومقدّمه: إبراهيم خلف</string>
+    <string name="offline_title">لا يوجد اتصال</string>
+    <string name="offline_body">اتأكد إن الإنترنت شغال على الموبايل، وبعدين دوس «حاول تاني».</string>
+    <string name="retry">حاول تاني</string>
+    <string name="download_started">جاري التنزيل…</string>
+    <string name="download_saved">اتحفظت في مجلد التنزيلات</string>
+    <string name="download_failed">مش عارف أنزّل الملف ده</string>
+    <string name="no_app_for_link">مفيش تطبيق على الموبايل يفتح اللينك ده</string>
+    <string name="pick_file">اختر صورة</string>
+</resources>
