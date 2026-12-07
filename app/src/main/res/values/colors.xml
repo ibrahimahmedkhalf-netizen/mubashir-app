@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_navy">#050D26</color>
+    <color name="brand_navy_soft">#0B1A3D</color>
+    <color name="brand_gold">#FFD75E</color>
+    <color name="brand_white">#F2F6FF</color>
+    <color name="brand_muted">#9FB0CE</color>
+    <color name="brand_line">#1E2F57</color>
+    <color name="launcher_bg">#CCE7FA</color>
+</resources>
