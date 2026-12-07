@@ -24,12 +24,14 @@
 
 ### بالـ Gradle
 
+محتاج JDK 17 و Android SDK (compileSdk 34) و Gradle 8.9 أو أحدث. الريبو مش فيه Gradle wrapper،
+فاستخدم `gradle` المثبّت عندك (أو `gradle wrapper` مرة واحدة لتوليده):
+
 ```bash
-./gradlew :app:assembleRelease
+gradle :app:assembleRelease
 ```
 
-محتاج JDK 17 و Android SDK (compileSdk 34). التوقيع بيقرأ من `keystore.properties`
-(شوف `keystore.properties.example`) — والملف ده والـ keystore مش موجودين في الريبو عن قصد.
+التوقيع بيقرأ من `keystore.properties` (شوف `keystore.properties.example`) — والملف ده والـ keystore مش موجودين في الريبو عن قصد.
 
 ### من غير Gradle
 
